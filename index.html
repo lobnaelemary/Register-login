@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+    <title> Login & Registeration </title>
+</head>
+<body>
+    <main>
+        <section class="container" id="container">
+            <div class="form-container sign-up">
+                <form>
+                    <h1>Create Account</h1>
+                    <div class="social-icons">
+                        <a href="#" class="icon"><i class="fa-brands fa-google fa-bounce"></i></a>
+                        <a href="#" class="icon"><i class="fa-brands fa-facebook fa-bounce"></i></a>
+                        <a href="#" class="icon"><i class="fa-brands fa-instagram fa-bounce"></i></a>
+                        <a href="#" class="icon"><i class="fa-brands fa-square-x-twitter fa-bounce"></i></a>
+                        <a href="#" class="icon"><i class="fa-brands fa-linkedin fa-bounce"></i></a>
+                    </div>
+                    <h4> Or Use Your Email For Registeration </h4>
+                    <input type="text" placeholder="User-Name">
+                    <input type="email" placeholder="Email">
+                    <input type="password" placeholder="Password">
+                    <input type="password" placeholder="Confirm Password">
+                    <button>Sign Up</button>
+                </form>
+            </div>
+
+            <div class="form-container sign-in">
+                <form>
+                    <h1>Login</h1>
+                    <div class="social-icons">
+                        <a href="#" class="icon"><i class="fa-brands fa-google fa-bounce"></i></a>
+                        <a href="#" class="icon"><i class="fa-brands fa-facebook fa-bounce"></i></a>
+                        <a href="#" class="icon"><i class="fa-brands fa-instagram fa-bounce"></i></a>
+                        <a href="#" class="icon"><i class="fa-brands fa-square-x-twitter fa-bounce"></i></a>
+                        <a href="#" class="icon"><i class="fa-brands fa-linkedin fa-bounce"></i></a>
+                    </div>
+                    <h4>Or Use Your Email & Password</h4>
+                    <input type="email" placeholder="Email">
+                    <input type="password" placeholder="Password">
+                    <a href="#">Forget Your Password</a>
+                    <button>Sign In</button>
+                </form>
+            </div>
+
+            <div class="toggle-container">
+                <div class="toggle">
+                    <div class="toggle-panel toggle-left">
+                        <h1>You Have Already An Account</h1>
+                        <p>Welcome Back Please Login</p>
+                        <button class="hidden" id="login">Sign In</button>
+                    </div>
+
+                    <div class="toggle-panel toggle-right">
+                        <h1>You Don't Have An Account?</h1>
+                        <p>Register New Account</p>
+                        <button class="hidden" id="register">Sign Up</button>
+                    </div> 
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="./script.js"></script>
+</body>
+<footer class="footer">
+    <p>&copy; Login Page. All rights reserved. LOBNA ELEMARY</p>
+</footer>
+</html>
